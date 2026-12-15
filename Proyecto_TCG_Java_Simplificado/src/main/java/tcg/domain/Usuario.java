@@ -1,0 +1,2 @@
+package tcg.domain;
+public abstract class Usuario { private final int idUsuario; private final String nombre,email; protected Usuario(int id,String n,String e){idUsuario=id;nombre=n;email=e;} public int getIdUsuario(){return idUsuario;} public String getNombre(){return nombre;} public String getEmail(){return email;} }
